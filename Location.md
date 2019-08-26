@@ -1,16 +1,16 @@
 # Location
 ### Properties:
-* `__startDescr = "" ` - стартовое описание
-* `__description = ""` - текущее описание (меняется в зависимости от погоды)
-* `__weather = 1` - текущая погода
-* `__weatherChances = []` - массив вероятностей смены погоды
-* `__expectedCommands = []` - массив ожидаемых команд
+* `__weather = {}` - текущая погода
+* `__weatherChances = {}` - словарь вероятностей смены погоды
 
 ### Base methods:
 * `__init__(self, startDescr, description, weather, weatherChances)` - инициализация
-* `__repr__()` - информация об объекте
-* `__str__()` - вывод текущего описания
-* `__call__()` - совершение хода локацией
+* `__repr__(self)` - информация об объекте
+* `__str__(self)` - вывод текущего описания
+* `__call__(self)` - совершение хода локацией
 
 ### Methods:
-* `getHi()` - вывод стартового описания
+* `getHi(self)`
+
+### Private methods:
+* `__changeWeather(self, message)`
