@@ -4,6 +4,7 @@
 * `__description = ""` - текущее описание (меняется в зависимости от погоды)
 * `__weather = 1` - текущая погода
 * `__weatherChances = []` - массив вероятностей смены погоды
+* `expectedCommands = []` - массив ожидаемых команд
 
 ### Base methods:
 * `__init__(self, startDescr, description, weather, weatherChances)` - инициализация
