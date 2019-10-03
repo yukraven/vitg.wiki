@@ -1,0 +1,5 @@
+1. [Player]() tapes the [message](). 
+2. [MessageGetter]() sends it to [Parser]().
+3. [Parser]() gets list of [commands]() and [keys]() from [message]().
+4. [Parser]() gets list [actions]() - dictionaries with [commands]() and corresponding [keys]().
+5. [Parser]() sends [actions]() to [Scene]().
