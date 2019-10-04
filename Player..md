@@ -1,0 +1,1 @@
+The person, who plays the [game](https://github.com/yukraven/vitg/wiki) and sends [messages]() to it. 
