@@ -1,1 +1,1 @@
-Usual string with the human-readable text. It can contains any words in any form.
+Usual string with the human-readable text. It can contains any words in any form. It is sent by [player](https://github.com/yukraven/vitg/wiki/Player) and received by [GameMasterNL]().
