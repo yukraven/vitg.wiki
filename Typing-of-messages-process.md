@@ -1,4 +1,4 @@
-1. [Player](https://github.com/yukraven/vitg/wiki/Player.) tapes the [message](). 
+1. [Player](https://github.com/yukraven/vitg/wiki/Player.) tapes the [messageNL](). 
 2. [GameMasterNL]() checks the dictionary of [current heroesNL](), checks "players" table of [databaseNL]() if not found it in [currentsNL]() and create another current one. 
 3. [GameMasterNL]() send message to [ParserNL]().
 4. [ParserNL]() gets list of [commandsNL]() and [keysNL]() from [messageNL]().
