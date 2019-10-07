@@ -1,0 +1,1 @@
+Usual string with the human-readable text. It can contains any words in any form.
